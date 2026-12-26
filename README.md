@@ -84,8 +84,10 @@ usb-inspector trust list
 Добавление устройства в реестр доверенных (используйте fingerprint из результатов сканирования):
 
 ```powershell
-usb-inspector trust add <device_fingerprint>
+usb-inspector trust add "ВСТАВЬТЕ_DEVICE_ID_ИЗ_SCAN"
 ```
+
+Замените текст в кавычках на фактический `device_id` из результатов сканирования. Устройство должно быть подключено в момент регистрации.
 
 Мониторинг изменений:
 
